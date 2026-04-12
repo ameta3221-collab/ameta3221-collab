@@ -8,6 +8,18 @@
 
 ---
 
+---
+
+## 🚀 About Me
+
+- 🎓 BCA Graduate  
+- 💻 Passionate about **Frontend Development**  
+- 🌱 Currently learning **MERN Stack**  
+- 🧠 Practicing **C++ & DSA**  
+- 🎯 Goal: Become a **Full Stack Developer**  
+
+---
+
 ## 🌐 Connect With Me
 
 <p align="center">
@@ -33,17 +45,7 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,nodejs,express,mongodb,git,github" />
 </p>
 
----
 
-## 🚀 About Me
-
-- 🎓 BCA Graduate  
-- 💻 Passionate about **Frontend Development**  
-- 🌱 Currently learning **MERN Stack**  
-- 🧠 Practicing **C++ & DSA**  
-- 🎯 Goal: Become a **Full Stack Developer**  
-
----
 
 ## 📊 GitHub Stats
 
